@@ -38,6 +38,16 @@ This puts the camera behind the man you control.
 - In multiplayer, players with the same game version and the same mod files can play together. Different files are refused.
 - Workshop items hold data only. Never put scripts or installers in one.
 
+## Adding a mod to the game
+**This is unofficial and at your own risk.** It is not supported, it can stop the game from starting, and a game update removes your change. Keep a copy of the file you change. Verifying the game files in your store puts the original back. This was tried on Linux only.
+
+1. In the game's `resources` folder, unpack `app.asar` (for example with the `asar` tool).
+2. Put your script, say `mymod.js`, next to `app/index.html`.
+3. Add this line at the end of `app/index.html`: `<script defer src="mymod.js"></script>`. Without `defer` your script runs before the game is there.
+4. Pack the folder into `app.asar` again.
+
+Nothing else in the page has to change. Ship only your own script and tell people to add the line themselves: never pass on the game's files.
+
 ## Asking for a hook
 Open an issue and say what your mod needs to do, not only which value it needs. Bugs in the game itself belong in the [Steam discussions](https://steamcommunity.com/app/5571410/discussions/).
 # Hooks
