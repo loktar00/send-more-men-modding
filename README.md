@@ -6,7 +6,7 @@ Hooks and documentation for people who make mods for [SEND MORE MEN](https://sto
 - **[CHANGES.md](CHANGES.md)**: what is new or different in each version of the game
 - **[llms.txt](llms.txt)**: the same in one file, to hand to an AI
 
-> **Status, December 28, 2026: the new hooks are not in the game yet.** The public version 1.12.18 has only the calls under "Follow a battle" in [HOOKS.md](HOOKS.md). `mod`, `hooks`, `on('frame')`, `camera`, `input`, `keyFor`, `controlled` and `groundHeight` are being built. Until they ship their names and details can still change, so this is the time to say what your mod needs. This note goes when they are in.
+The hooks are in the game **from 1.12.19**.
 
 ## What you can count on
 - **Once a hook is in the game, its name does not change from update to update.** The same goes for what a hook hands you and what it takes back.
@@ -34,8 +34,8 @@ This puts the camera behind the man you control.
 ## Good to know
 - Mods are unofficial. They are not checked, hosted or supported by the game.
 - Do not pass on any of the game's files or code. A mod contains only your own work.
-- The first hook you use marks the game MODDED.
-- In multiplayer, players with the same game version and the same mods can play together.
+- Declaring your mod or using your first hook marks the game MODDED.
+- In multiplayer, players with the same game version and the same mod files can play together. Different files are refused.
 - Workshop items hold data only. Never put scripts or installers in one.
 
 ## Asking for a hook
