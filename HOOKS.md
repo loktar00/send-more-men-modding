@@ -64,8 +64,8 @@ In Custom Battle, scenarios, the other single-player modes and multiplayer match
 
 ## Multiplayer
 - Two players with the same game version and the same mod files play together. Different files cannot join each other, and neither can a modded and an unmodded game.
-- The game compares its own script, the contents of every other script on the page, and the names and versions of the declared mods. A script it cannot read, such as one from another site, counts by its address only.
-- Files your script loads by itself are not compared, only your declared name and version.
+- The game compares its own script, the contents of every other script on the page, and the names and versions of the declared mods. Keep your scripts next to the game's page, not on another site.
+- If your script loads more files, raise your declared version whenever one of them changes, so that both players have the same.
 - Have every script in place before the lobby opens. One added later is not part of the match, the rematch or a rejoin.
 - A game that uses hooks without declaring a mod matches only another such game with the same scripts.
 
