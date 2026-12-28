@@ -2,6 +2,8 @@
 
 Everything hangs on `window.SMMMods.v1`. Distances are in meters, times in seconds, angles in radians. You get plain copies of values: changing them changes nothing in the game.
 
+**Not in the public game yet (1.12.18):** everything under "Before your first hook" except `version`, and everything under "See and control". They are being built and can still change until they ship. "Follow a battle" works today.
+
 ## Before your first hook
 | Call | What it does |
 |---|---|
@@ -22,7 +24,7 @@ Each hook you register gives back a function that switches it off again, or `nul
 | `groundHeight(x, z)` | when you ask | the height of the ground there | |
 
 ## Follow a battle
-For offline Custom Battles. Outside of one you get `null`.
+For offline Custom Battles. Outside of one you get `null`. In 1.12.18 a mod that uses these calls cannot play multiplayer until the game is started again without it.
 
 | Call | What you get |
 |---|---|

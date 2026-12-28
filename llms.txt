@@ -6,8 +6,10 @@ Hooks and documentation for people who make mods for [SEND MORE MEN](https://sto
 - **[CHANGES.md](CHANGES.md)**: what is new or different in each version of the game
 - **[llms.txt](llms.txt)**: the same in one file, to hand to an AI
 
+> **Status, December 28, 2026: the new hooks are not in the game yet.** The public version 1.12.18 has only the calls under "Follow a battle" in [HOOKS.md](HOOKS.md). `mod`, `hooks`, `on('frame')`, `camera`, `input`, `keyFor`, `controlled` and `groundHeight` are being built. Until they ship their names and details can still change, so this is the time to say what your mod needs. This note goes when they are in.
+
 ## What you can count on
-- **Hook names do not change from update to update.** The same goes for what a hook hands you and what it takes back.
+- **Once a hook is in the game, its name does not change from update to update.** The same goes for what a hook hands you and what it takes back.
 - **If one ever has to change, this repo is updated with that game update**, and the patch notes say so. [CHANGES.md](CHANGES.md) gets a line for every version of the game, also when nothing changed for mods.
 - **Names inside the game's own script are not part of this.** They can change with any update, so a mod that searches or edits the script can break each time. Where a hook does what you need, it is the safer choice.
 
@@ -42,6 +44,8 @@ Open an issue and say what your mod needs to do, not only which value it needs. 
 
 Everything hangs on `window.SMMMods.v1`. Distances are in meters, times in seconds, angles in radians. You get plain copies of values: changing them changes nothing in the game.
 
+**Not in the public game yet (1.12.18):** everything under "Before your first hook" except `version`, and everything under "See and control". They are being built and can still change until they ship. "Follow a battle" works today.
+
 ## Before your first hook
 | Call | What it does |
 |---|---|
@@ -62,7 +66,7 @@ Each hook you register gives back a function that switches it off again, or `nul
 | `groundHeight(x, z)` | when you ask | the height of the ground there | |
 
 ## Follow a battle
-For offline Custom Battles. Outside of one you get `null`.
+For offline Custom Battles. Outside of one you get `null`. In 1.12.18 a mod that uses these calls cannot play multiplayer until the game is started again without it.
 
 | Call | What you get |
 |---|---|
@@ -81,9 +85,9 @@ A hook changes what a player sees and presses, never how a battle is decided. Th
 
 One entry for every version of the game, newest first.
 
-## Next version
+## Next version (not out yet, can still change)
 - New: `mod()`, `hooks`, `on('frame')`, `camera()`, `input()`, `keyFor()`, `controlled()`, `groundHeight()`
 - Changed: a mod that uses hooks no longer closes multiplayer. Players with the same game version and the same mods can play together.
 
-## Before that
+## 1.12.18 and earlier
 - `battle()`, `settings()`, `units()` and the events `start`, `step` and `end`, for offline Custom Battles

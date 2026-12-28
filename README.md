@@ -6,8 +6,10 @@ Hooks and documentation for people who make mods for [SEND MORE MEN](https://sto
 - **[CHANGES.md](CHANGES.md)**: what is new or different in each version of the game
 - **[llms.txt](llms.txt)**: the same in one file, to hand to an AI
 
+> **Status, December 28, 2026: the new hooks are not in the game yet.** The public version 1.12.18 has only the calls under "Follow a battle" in [HOOKS.md](HOOKS.md). `mod`, `hooks`, `on('frame')`, `camera`, `input`, `keyFor`, `controlled` and `groundHeight` are being built. Until they ship their names and details can still change, so this is the time to say what your mod needs. This note goes when they are in.
+
 ## What you can count on
-- **Hook names do not change from update to update.** The same goes for what a hook hands you and what it takes back.
+- **Once a hook is in the game, its name does not change from update to update.** The same goes for what a hook hands you and what it takes back.
 - **If one ever has to change, this repo is updated with that game update**, and the patch notes say so. [CHANGES.md](CHANGES.md) gets a line for every version of the game, also when nothing changed for mods.
 - **Names inside the game's own script are not part of this.** They can change with any update, so a mod that searches or edits the script can break each time. Where a hook does what you need, it is the safer choice.
 
