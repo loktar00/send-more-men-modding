@@ -2,6 +2,9 @@
 
 One entry for every version of the game, newest first.
 
+## 1.13.3
+- No changes to the mod API or hooks.
+
 ## 1.13.1
 - No changes to the mod API or hooks.
 
