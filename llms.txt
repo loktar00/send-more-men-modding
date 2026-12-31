@@ -141,6 +141,14 @@ A hook changes what a player sees and presses, never how a battle is decided. Th
 
 One entry for every version of the game, newest first.
 
+## 1.14.1
+- No changes to the mod API or hooks.
+- New: soldiers, riders, animals and crews are drawn from every side (NEW SOLDIER ART (BETA)). The game picks the side from the camera in use, so a mod that moves the view with `camera()` gets men seen from the front and from behind. It is a look only: battles play the same with it on or off.
+- The player can switch it off, and on a Steam Deck it starts off. Do not count on either look.
+- For tools that read or write painted soldiers: a drawing (`dr`) can now also hold `hf` and `hb` (the head from the front and from behind), `tf` and `tb` (the same for the torso) and `v` (the player's choices and marks for these pages). All five are optional, and drawings without them work as before. The game makes a missing front or back from the side.
+- An older version of the game leaves these pages out. Saving any soldier there writes all of the painted soldiers back without them.
+- A multiplayer match takes an army code of up to 8,000 characters, as before. If the painted fronts and backs make a code longer than that, the match leaves them out and the game makes them from the side.
+
 ## 1.13.3
 - No changes to the mod API or hooks.
 
