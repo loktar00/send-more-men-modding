@@ -141,6 +141,10 @@ A hook changes what a player sees and presses, never how a battle is decided. Th
 
 One entry for every version of the game, newest first.
 
+## 1.14.3
+- No changes to the mod API or hooks.
+- Tools that read or write painted soldiers can preserve an optional `lines` field in a soldier's look. It maps game events to lists of plain-text lines. The event keys are `cry`, `move`, `hurt`, `kill`, `die` and `win`. Each event can hold up to three lines of 32 Unicode code points each. A soldier without custom lines still uses the usual lines. The field travels with shared soldiers, armies and packs.
+
 ## 1.14.2
 - No changes to the mod API or hooks.
 - A multiplayer match now takes an army code of up to 40,000 characters and 400 rows. Before, it was 8,000 characters.
