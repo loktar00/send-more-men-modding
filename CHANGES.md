@@ -2,6 +2,11 @@
 
 One entry for every version of the game, newest first.
 
+## 1.14.2
+- No changes to the mod API or hooks.
+- A multiplayer match now takes an army code of up to 40,000 characters and 400 rows. Before, it was 8,000 characters. An army that can be saved can be played.
+- For tools that read or write painted soldiers: `v` in a drawing (`dr`) can now also hold `e`, the eyes seen from the front: 2 for two eyes, 0 for none. Without it the game shows only the eyes painted in the side view. A painted front of the head keeps its own eyes.
+
 ## 1.14.1
 - No changes to the mod API or hooks.
 - New: soldiers, riders, animals and crews are drawn from every side (NEW SOLDIER ART (BETA)). The game picks the side from the camera in use, so a mod that moves the view with `camera()` gets men seen from the front and from behind. It is a look only: battles play the same with it on or off.
